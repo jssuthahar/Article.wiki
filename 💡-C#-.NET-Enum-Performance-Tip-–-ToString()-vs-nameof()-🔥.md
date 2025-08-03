@@ -1,0 +1,1 @@
+💡 C#/.NET Enum Performance Tip – ToString() vs nameof() 🔥
