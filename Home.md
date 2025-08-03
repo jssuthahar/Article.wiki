@@ -1,7 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here’s the updated <strong>GitHub Wiki Home Page</strong> with a clean, professional <strong>footer</strong> section added at the end:</p>
-<hr>
 <h1>👋 Welcome to Suthahar Jegatheesan’s Wiki</h1>
 <h2>👨‍💻 About Me</h2>
 <p>Hi there! I’m <strong>Suthahar Jegatheesan</strong>, a Mobile and Cloud Specialist/Architect with <strong>17+ years</strong> of hands-on experience in software engineering. I’ve worked across industries including E-commerce, Insurance, ERP, Financial, Manufacturing, Oil &amp; Gas, and Defence.</p>
