@@ -83,10 +83,3 @@
 <p>➡️ <strong><a href="https://github.com/jssuthahar">Follow me on GitHub</a></strong> for updates and fresh ideas!</p>
 <p><a href="https://github.com/jssuthahar"><img src="https://img.shields.io/github/followers/jssuthahar?label=Follow&amp;style=social" alt="Follow Me"></a></p>
 <hr>
-<blockquote>
-<p><em>This GitHub Wiki is maintained by Suthahar Jegatheesan.</em><br>
-<em>Content reflects personal views, professional experience, and community contributions.</em><br>
-<em>Feel free to contribute ideas or improvements by opening an issue or pull request in the main repository.</em></p>
-<p>📌 <strong>Last Updated:</strong> August 2025<br>
-📫 <strong>Contact:</strong> <a href="https://github.com/jssuthahar">GitHub</a> | <a href="https://www.msdevbuild.com/">Blog</a></p>
-</blockquote>
