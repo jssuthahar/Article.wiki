@@ -83,18 +83,6 @@
 <p>➡️ <strong><a href="https://github.com/jssuthahar">Follow me on GitHub</a></strong> for updates and fresh ideas!</p>
 <p><a href="https://github.com/jssuthahar"><img src="https://img.shields.io/github/followers/jssuthahar?label=Follow&amp;style=social" alt="Follow Me"></a></p>
 <hr>
-<h2>📬 Contact</h2>
-
-Platform | Link
--- | --
-🌐 LinkedIn | Suthahar Jeganathan
-📺 YouTube | MSDEVBUILD
-🗣️ Tamil YouTube | MSDEVBUILD TAMIL
-📝 Blog | msdevbuild.com
-📲 WhatsApp Channel | Join Here
-
-
-<h2>🔻 Footer</h2>
 <blockquote>
 <p><em>This GitHub Wiki is maintained by Suthahar Jegatheesan.</em><br>
 <em>Content reflects personal views, professional experience, and community contributions.</em><br>
